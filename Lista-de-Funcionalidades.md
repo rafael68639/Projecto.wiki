@@ -1,5 +1,3 @@
-# Lista de Funcionalidades
-
 Abaixo encontra-se a listagem detalhada das funcionalidades do sistema, identificadas com código único, descrição e respetivos utilizadores autorizados:
 
 * **Função 1: Registo e Autenticação de Utilizadores**
