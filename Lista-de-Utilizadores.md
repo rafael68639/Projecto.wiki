@@ -1,5 +1,3 @@
-# Lista de Utilizadores
-
 Abaixo encontram-se identificados os diferentes perfis de utilizadores que interagem com o sistema de software da LAN Party 2026:
 
 1. **Participante / Estudante**
